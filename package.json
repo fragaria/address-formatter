@@ -1,6 +1,6 @@
 {
   "name": "@fragaria/address-formatter",
-  "version": "7.1.2",
+  "version": "7.2.0",
   "description": "Universal international address formatting in Javascript",
   "main": "dist/cjs/address-formatter.js",
   "types": "index.d.ts",
